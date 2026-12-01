@@ -99,6 +99,24 @@ export default function HomePage() {
       accentColor: "green" as const,
       year: "2026",
     },
+    {
+      id: "jobtry",
+      title: "JobTry AI",
+      subtitle: "AI Product Build: Campus Talent Matching & LLM Brief Engine",
+      description:
+        "An AI-first university talent marketplace by SchoolTry featuring an explainable 4-factor AI matching engine, tone-directed LLM brief refinement, automated chat moderation, and dual escrow.",
+      tags: ["AI Product Build", "LLM Brief Engine", "Explainable Matching", "Vue 3 & Laravel"],
+      metrics: [
+        { label: "AI Matching", value: "4-Factor Explainable" },
+        { label: "LLM Pipeline", value: "4-Model Fallback" },
+        { label: "Ecosystem", value: "4 Portals · Dual Escrow" },
+      ],
+      imageSrc: "/images/projects/jobtry/01_landing_hero.png",
+      imageBgClass: "bg-[#181918]",
+      link: "/projects/jobtry",
+      accentColor: "orange" as const,
+      year: "2026",
+    },
   ];
 
   const capabilities = [
@@ -236,21 +254,25 @@ export default function HomePage() {
               </p>
             </div>
 
-            {/* Grid layout showcasing 4 featured projects in a balanced 2-row asymmetric grid */}
+            {/* Grid layout showcasing 5 featured projects */}
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10 items-start">
-              {/* Row 1: Card 1 — Proptii + Card 2 — MyEduFusion */}
+              {/* Row 1: Card 1 (Proptii) + Card 2 (MyEduFusion) */}
               <div className="lg:col-span-3">
                 <ProjectCard {...projects[0]} />
               </div>
               <div className="lg:col-span-2">
                 <ProjectCard {...projects[1]} />
               </div>
-              {/* Row 2: Card 3 — EasyEase + Card 4 — My Contribution */}
+              {/* Row 2: Card 3 (EasyEase) + Card 4 (My Contribution) */}
               <div className="lg:col-span-2">
                 <ProjectCard {...projects[2]} />
               </div>
               <div className="lg:col-span-3">
                 <ProjectCard {...projects[3]} />
+              </div>
+              {/* Row 3: Card 5 (JobTry AI full-width closing showcase) */}
+              <div className="lg:col-span-5">
+                <ProjectCard {...projects[4]} />
               </div>
             </div>
           </div>
