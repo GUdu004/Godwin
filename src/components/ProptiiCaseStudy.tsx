@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { 
   ArrowLeft, 
+  ArrowUpRight,
   ZoomIn,
   CheckCircle2
 } from "lucide-react";
@@ -585,6 +586,25 @@ export default function ProptiiCaseStudy() {
               </div>
             </div>
           </div>
+        </section>
+
+        {/* Next Case Study Navigation */}
+        <section className="pt-8 border-t border-border-muted flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="flex flex-col gap-1">
+            <span className="text-[11px] font-mono uppercase tracking-wider text-text-muted">
+              Next Case Study
+            </span>
+            <span className="text-xl font-bold text-text-primary">
+              MyEduFusion — Fault-Tolerant Enterprise SIS &amp; Offline-First Design System
+            </span>
+          </div>
+          <Link
+            href="/projects/myedufusion"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-bg-tertiary border border-border-muted text-text-primary hover:bg-text-primary hover:text-bg-secondary transition-all text-xs font-semibold w-fit"
+          >
+            <span>Explore MyEduFusion</span>
+            <ArrowUpRight className="w-4 h-4" />
+          </Link>
         </section>
       </article>
 

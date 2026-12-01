@@ -37,8 +37,8 @@ const FAN_CARDS = [
     hideOnMobile: true,
   },
   {
-    img: "/images/projects/proptii/slide_02.png",
-    alt: "Proptii Architecture",
+    img: "/images/projects/my-contribution/playstore_01_home_dashboard.png",
+    alt: "My Contribution Home Dashboard",
     translateY: 36, // S-curve valley trough
     rotate: -0.5,
     opacity: 0.48,
@@ -107,8 +107,8 @@ const FAN_CARDS = [
     scale: 1.03,
   },
   {
-    img: "/images/projects/easyease/slide_11.png",
-    alt: "EasyEase 3D Space",
+    img: "/images/projects/my-contribution/preview_3_circle_creation_28s.gif",
+    alt: "My Contribution Circle Creation Flow",
     translateY: -62,
     mobileTranslateY: -12,
     rotate: 1.5,
@@ -137,8 +137,8 @@ const FAN_CARDS = [
     scale: 1.12,
   },
   {
-    img: "/images/projects/easyease/slide_12.png",
-    alt: "EasyEase Mobile UI",
+    img: "/images/projects/easyease/EasyEase_Cover_01.jpg",
+    alt: "EasyEase Cover Showcase",
     translateY: -132,
     mobileTranslateY: -42,
     rotate: 0.0,
@@ -147,8 +147,8 @@ const FAN_CARDS = [
     scale: 1.15,
   },
   {
-    img: "/images/projects/easyease/EasyEase_Cover_01.jpg",
-    alt: "EasyEase Cover Showcase",
+    img: "/images/projects/my-contribution/playstore_feature_graphic_1024x500.png",
+    alt: "My Contribution Showcase",
     translateY: -150, // Peak hero card
     mobileTranslateY: -50,
     rotate: -0.5,

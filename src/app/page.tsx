@@ -81,6 +81,24 @@ export default function HomePage() {
       accentColor: "orange" as const,
       year: "2022",
     },
+    {
+      id: "my-contribution",
+      title: "My Contribution",
+      subtitle: "Non-Custodial Rotating Savings Ledger (0→1 Solo Build)",
+      description:
+        "A non-custodial mobile social ledger digitizing rotating savings circles (Ajo, Esusu, Chama, ROSCA) with dual-verification, diaspora FX tracking, and 3 rotation modes — owned, designed, and built solo.",
+      tags: ["FinTech Mobile", "0→1 Product Owner", "Design Systems", "React Native & Supabase"],
+      metrics: [
+        { label: "Fund Custody", value: "0% Non-Custodial" },
+        { label: "Ownership", value: "Solo 0→1 Ship" },
+        { label: "Coordination", value: "3 Modes · 4 Langs" },
+      ],
+      imageSrc: "/images/projects/my-contribution/playstore_feature_graphic_1024x500.png",
+      imageBgClass: "bg-[#102715]",
+      link: "/projects/my-contribution",
+      accentColor: "green" as const,
+      year: "2026",
+    },
   ];
 
   const capabilities = [
@@ -133,6 +151,8 @@ export default function HomePage() {
         "Developer Experience (DevEx)",
         "Next.js / HTML5",
         "Tailwind CSS",
+        "React Native / Expo",
+        "Supabase / Postgres",
       ],
     },
   ];
@@ -216,19 +236,21 @@ export default function HomePage() {
               </p>
             </div>
 
-            {/* Grid layout showcasing 3 featured projects */}
+            {/* Grid layout showcasing 4 featured projects in a balanced 2-row asymmetric grid */}
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10 items-start">
-              {/* Card 1 — Proptii */}
+              {/* Row 1: Card 1 — Proptii + Card 2 — MyEduFusion */}
               <div className="lg:col-span-3">
                 <ProjectCard {...projects[0]} />
               </div>
-              {/* Card 2 — MyEduFusion */}
               <div className="lg:col-span-2">
                 <ProjectCard {...projects[1]} />
               </div>
-              {/* Card 3 — EasyEase */}
-              <div className="lg:col-span-5">
+              {/* Row 2: Card 3 — EasyEase + Card 4 — My Contribution */}
+              <div className="lg:col-span-2">
                 <ProjectCard {...projects[2]} />
+              </div>
+              <div className="lg:col-span-3">
+                <ProjectCard {...projects[3]} />
               </div>
             </div>
           </div>

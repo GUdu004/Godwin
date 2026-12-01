@@ -5,6 +5,7 @@ import Link from "next/link";
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowUpRight,
   TrendingUp,
   Clock,
   Users,
@@ -451,6 +452,25 @@ export default function EasyEaseCaseStudy() {
               </div>
             ))}
           </div>
+        </section>
+
+        {/* Next Case Study Navigation */}
+        <section className="pt-8 border-t border-border-muted flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="flex flex-col gap-1">
+            <span className="text-[11px] font-mono uppercase tracking-wider text-text-muted">
+              Next Case Study
+            </span>
+            <span className="text-xl font-bold text-text-primary">
+              My Contribution — Non-Custodial Rotating Savings Ledger (0→1)
+            </span>
+          </div>
+          <Link
+            href="/projects/my-contribution"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-bg-tertiary border border-border-muted text-text-primary hover:bg-text-primary hover:text-bg-secondary transition-all text-xs font-semibold w-fit"
+          >
+            <span>Explore My Contribution</span>
+            <ArrowUpRight className="w-4 h-4" />
+          </Link>
         </section>
       </article>
 

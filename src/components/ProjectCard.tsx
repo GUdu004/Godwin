@@ -18,6 +18,7 @@ interface ProjectCardProps {
   tags: string[];
   metrics: Metric[];
   imageSrc: string;
+  imageBgClass?: string;
   link: string;
   accentColor?: "blue" | "green" | "orange";
   year?: string;
@@ -31,6 +32,7 @@ export function ProjectCard({
   tags,
   metrics,
   imageSrc,
+  imageBgClass = "bg-white",
   link,
   accentColor = "blue",
   year = "2024",
@@ -41,11 +43,11 @@ export function ProjectCard({
     <>
       <div className="group flex flex-col gap-0">
         {/* ── Full-bleed image frame ─────────────────────────── */}
-        <div className="fabrica-card relative aspect-[16/9] w-full overflow-hidden">
+        <div className={`fabrica-card relative aspect-[16/9] w-full overflow-hidden ${imageBgClass}`}>
           <img
             src={imageSrc}
             alt={`${title} UI Mockup`}
-            className="w-full h-full object-contain bg-white group-hover:scale-[1.04] transition-transform duration-700 ease-out"
+            className={`w-full h-full object-contain ${imageBgClass} group-hover:scale-[1.04] transition-transform duration-700 ease-out`}
           />
 
           {/* Dark scrim on hover */}
