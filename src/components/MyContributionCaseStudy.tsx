@@ -70,7 +70,7 @@ export default function MyContributionCaseStudy() {
       label: "End-to-End Ownership",
       value: "Solo",
       unit: "0→1 Ship",
-      desc: "Owned product strategy, Lumina design system, React Native mobile app, Supabase backend, and Play Store release compliance.",
+      desc: "Owned product strategy, design system, React Native mobile app, Supabase backend, and Play Store release compliance.",
     },
     {
       label: "Inclusive Coordination",
@@ -183,7 +183,7 @@ export default function MyContributionCaseStudy() {
         </h1>
 
         <p className="text-xl sm:text-2xl text-text-secondary max-w-4xl leading-snug font-normal">
-          A non-custodial mobile social ledger digitizing rotating savings circles (Ajo, Esusu, Chama, ROSCA) for Nigerian and diaspora communities — owned, designed, and built solo from 0→1.
+          A non-custodial mobile social ledger digitizing rotating savings circles (Ajo, Esusu, Chama, ROSCA) for Nigerian and diaspora communities, owned, designed, and built solo from 0→1.
         </p>
 
         {/* Live Product Site CTA */}
@@ -227,7 +227,7 @@ export default function MyContributionCaseStudy() {
           onClick={() =>
             setActiveImage({
               src: "/images/projects/my-contribution/playstore_feature_graphic_1024x500.png",
-              alt: "My Contribution — Peer-to-Peer Rotating Savings & Trust Ledger",
+              alt: "My Contribution: Peer-to-Peer Rotating Savings & Trust Ledger",
             })
           }
         >
@@ -244,7 +244,7 @@ export default function MyContributionCaseStudy() {
         </div>
       </section>
 
-      {/* Key Metric Cards — split-card hover-merge layout */}
+      {/* Key Metric Cards: split-card hover-merge layout */}
       <section className="max-w-7xl mx-auto px-6 mb-20">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {metrics.map((m, idx) => (
@@ -305,10 +305,10 @@ export default function MyContributionCaseStudy() {
                 Digitizing Trust Without Touching the Money
               </h2>
               <p className="text-sm text-text-secondary leading-relaxed">
-                Millions of people across Nigeria and the global diaspora rely on rotating savings groups (Ajo, Esusu, Chama) to fund rent, tuition, and business capital. Yet most circles still coordinate in chaotic WhatsApp threads and fragile spreadsheets — leading to lost receipts, awkward payment chasing, and broken trust.
+                Millions of people across Nigeria and the global diaspora rely on rotating savings groups (Ajo, Esusu, Chama) to fund rent, tuition, and business capital. Yet most circles still coordinate in chaotic WhatsApp threads and fragile spreadsheets, leading to lost receipts, awkward payment chasing, and broken trust.
               </p>
               <p className="text-sm text-text-secondary leading-relaxed">
-                As Product Owner, my core strategic insight was that <strong>existing circles don&apos;t want a fintech app holding their pooled money</strong> — they already trust their personal banks and each other. By designing a strictly <strong>non-custodial coordination and trust ledger</strong>, My Contribution removes regulatory friction, unlocks instant diaspora participation, and focuses 100% on administrative clarity.
+                As Product Owner, my core strategic insight was that <strong>existing circles don&apos;t want a fintech app holding their pooled money</strong>; they already trust their personal banks and each other. By designing a strictly <strong>non-custodial coordination and trust ledger</strong>, My Contribution removes regulatory friction, unlocks instant diaspora participation, and focuses 100% on administrative clarity.
               </p>
             </div>
 
@@ -344,7 +344,7 @@ export default function MyContributionCaseStudy() {
               Designing Around Real-World Social Friction
             </h2>
             <p className="text-sm text-text-secondary mt-3 leading-relaxed">
-              Because funds move off-app via personal bank transfers and remittance apps, the UX had to make off-app reality legible, verifiable, and emotionally safe — without feeling punitive or bureaucratic.
+              Because funds move off-app via personal bank transfers and remittance apps, the UX had to make off-app reality legible, verifiable, and emotionally safe, without feeling punitive or bureaucratic.
             </p>
           </div>
 
@@ -413,7 +413,7 @@ export default function MyContributionCaseStudy() {
               Zero-Friction Onboarding to Circle Launch
             </h2>
             <p className="text-sm text-text-secondary mt-3 leading-relaxed">
-              Real device captures of the first-run experience — from establishing the non-custodial trust promise through zero-cost sign-up and configuring a live contribution circle. Click any flow to inspect full-screen.
+              Real device captures of the first-run experience, from establishing the non-custodial trust promise through zero-cost sign-up and configuring a live contribution circle. Click any flow to inspect full-screen.
             </p>
           </div>
 
@@ -428,7 +428,7 @@ export default function MyContributionCaseStudy() {
                   onClick={() =>
                     setActiveImage({
                       src: flow.gif,
-                      alt: `My Contribution — ${flow.title}`,
+                      alt: `My Contribution: ${flow.title}`,
                     })
                   }
                 >
@@ -456,15 +456,15 @@ export default function MyContributionCaseStudy() {
           </div>
         </section>
 
-        {/* Section 04: The Lumina Design System */}
+        {/* Section 04: Visual Language & Design System */}
         <section className="flex flex-col gap-10">
           <div className="max-w-3xl">
             <span className="section-label">04. Visual Language &amp; Design System</span>
             <h2 className="text-3xl font-bold text-text-primary tracking-tight mt-1">
-              Lumina: Calm, Breathable Social Finance
+              Calm, Breathable Social Finance
             </h2>
             <p className="text-sm text-text-secondary mt-3 leading-relaxed">
-              Financial tools often feel cold, dense, or anxiety-inducing. I created the <strong>Lumina</strong> design system to blend modern minimalism with soft elevation — pairing <strong>Mint Green</strong> (growth and verified savings) with <strong>Lavender</strong> (community and social streaks), geometric <strong>Outfit</strong> display headings, and high-legibility <strong>Inter</strong> tabular figures.
+              Financial tools often feel cold, dense, or anxiety-inducing. I created a custom design system that blends modern minimalism with soft elevation, pairing <strong>Mint Green</strong> (growth and verified savings) with <strong>Lavender</strong> (community and social streaks), geometric <strong>Outfit</strong> display headings, and high-legibility <strong>Inter</strong> tabular figures.
             </p>
           </div>
 
@@ -576,7 +576,7 @@ export default function MyContributionCaseStudy() {
                 From Figma Tokens to Production Android Bundle.
               </h2>
               <p className="text-sm text-white/60 max-w-2xl leading-relaxed">
-                Rather than stopping at static prototypes, I engineered the full production mobile app and serverless backend myself — closing the gap between design intent and shipped behavior.
+                Rather than stopping at static prototypes, I engineered the full production mobile app and serverless backend myself, closing the gap between design intent and shipped behavior.
               </p>
             </div>
 
@@ -587,7 +587,7 @@ export default function MyContributionCaseStudy() {
                   <span>React Native &amp; Expo</span>
                 </div>
                 <p className="text-xs text-white/60 leading-relaxed">
-                  Strict TypeScript codebase, tokenized Lumina UI component library, TanStack Query state management, floating tab navigation, and 4-language i18n.
+                  Strict TypeScript codebase, tokenized UI component library, TanStack Query state management, floating tab navigation, and 4-language i18n.
                 </p>
               </div>
 
@@ -621,7 +621,7 @@ export default function MyContributionCaseStudy() {
               Next Case Study
             </span>
             <span className="text-xl font-bold text-text-primary">
-              Proptii — B2B PropTech SaaS &amp; Notification Architecture
+              Proptii: B2B PropTech SaaS &amp; Notification Architecture
             </span>
           </div>
           <Link

@@ -461,7 +461,7 @@ export default function EasyEaseCaseStudy() {
               Next Case Study
             </span>
             <span className="text-xl font-bold text-text-primary">
-              My Contribution — Non-Custodial Rotating Savings Ledger (0→1)
+              My Contribution: Non-Custodial Rotating Savings Ledger (0→1)
             </span>
           </div>
           <Link

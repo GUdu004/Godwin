@@ -595,7 +595,7 @@ export default function ProptiiCaseStudy() {
               Next Case Study
             </span>
             <span className="text-xl font-bold text-text-primary">
-              MyEduFusion — Fault-Tolerant Enterprise SIS &amp; Offline-First Design System
+              MyEduFusion: Fault-Tolerant Enterprise SIS &amp; Offline-First Design System
             </span>
           </div>
           <Link

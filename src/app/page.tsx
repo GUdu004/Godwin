@@ -86,7 +86,7 @@ export default function HomePage() {
       title: "My Contribution",
       subtitle: "Non-Custodial Rotating Savings Ledger (0→1 Solo Build)",
       description:
-        "A non-custodial mobile social ledger digitizing rotating savings circles (Ajo, Esusu, Chama, ROSCA) with dual-verification, diaspora FX tracking, and 3 rotation modes — owned, designed, and built solo.",
+        "A non-custodial mobile social ledger digitizing rotating savings circles (Ajo, Esusu, Chama, ROSCA) with dual-verification, diaspora FX tracking, and 3 rotation modes, owned, designed, and built solo.",
       tags: ["FinTech Mobile", "0→1 Product Owner", "Design Systems", "React Native & Supabase"],
       metrics: [
         { label: "Fund Custody", value: "0% Non-Custodial" },

@@ -435,7 +435,7 @@ export default function MyEduFusionCaseStudy() {
               Next Case Study
             </span>
             <span className="text-xl font-bold text-text-primary">
-              EasyEase — Gamified STEM EdTech Platform &amp; Interactive 3D Sandbox
+              EasyEase: Gamified STEM EdTech Platform &amp; Interactive 3D Sandbox
             </span>
           </div>
           <Link
