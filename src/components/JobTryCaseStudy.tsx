@@ -510,12 +510,80 @@ export default function JobTryCaseStudy() {
           </div>
         </section>
 
-        {/* Section 05: Full-Stack AI Architecture */}
+        {/* Section 05: Research, Discovery & Product Validation */}
+        <section className="flex flex-col gap-10">
+          <div className="max-w-3xl">
+            <span className="section-label">05. Research, Discovery &amp; Product Validation</span>
+            <h2 className="text-3xl font-bold text-text-primary tracking-tight mt-1">
+              Solving the Campus Portfolio Catch-22 Without Compromising Academics
+            </h2>
+            <p className="text-sm text-text-secondary mt-3 leading-relaxed">
+              Every core UX and AI decision traced back to three validated tensions across SchoolTry&apos;s student, lecturer, and employer ecosystem.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-muted fabrica-shadow flex flex-col gap-3">
+              <span className="font-mono text-[11px] text-text-muted uppercase tracking-wider">Insight 01 · Student Supply</span>
+              <h3 className="text-base font-bold text-text-primary">The Campus Portfolio Catch-22</h3>
+              <p className="text-xs text-text-secondary leading-relaxed">
+                Students need flexible campus income for sustenance, yet cannot get hired without a portfolio and cannot build one without getting hired. On generalist platforms, they burn out competing against seasoned professionals.
+              </p>
+              <div className="pt-3 mt-auto border-t border-border-muted text-xs text-text-primary">
+                <span className="font-semibold">Product Response:</span> A shielded peer-only marketplace at a standardized $10 to $15/hr tier with Behance-inspired portfolios that auto-generate verified artifacts on project completion.
+              </div>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-muted fabrica-shadow flex flex-col gap-3">
+              <span className="font-mono text-[11px] text-text-muted uppercase tracking-wider">Insight 02 · Academic Safeguard</span>
+              <h3 className="text-base font-bold text-text-primary">Academic Vulnerability Index (AVI) Gating</h3>
+              <p className="text-xs text-text-secondary leading-relaxed">
+                Partner institutions needed assurance that freelance work would not derail struggling students, while students needed their raw CGPAs protected from external recruiters.
+              </p>
+              <div className="pt-3 mt-auto border-t border-border-muted text-xs text-text-primary">
+                <span className="font-semibold">Product Response:</span> Integrated CGPA stability into the AI matching engine as standardized AVI tiers, automatically gating high-vulnerability students from taking jobs while keeping raw grades private.
+              </div>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-muted fabrica-shadow flex flex-col gap-3">
+              <span className="font-mono text-[11px] text-text-muted uppercase tracking-wider">Insight 03 · Demand &amp; Trust</span>
+              <h3 className="text-base font-bold text-text-primary">Low-Risk Delegation &amp; Platform Integrity</h3>
+              <p className="text-xs text-text-secondary leading-relaxed">
+                Agile SMEs and founders needed affordable delegation without hiring full-time staff, while lecturers sought structured consulting income and oversight without off-platform leakage.
+              </p>
+              <div className="pt-3 mt-auto border-t border-border-muted text-xs text-text-primary">
+                <span className="font-semibold">Product Response:</span> Service-Bridge SSO with SchoolTry, MFA-gated escrow splits (75% student / 25% platform; 10% institutional lecturer consultancy fee), and AI chat monitoring against circumvention.
+              </div>
+            </div>
+          </div>
+
+          {/* Target KPIs & Success Benchmarks */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            {[
+              { value: "$10-$15/hr", label: "Standardized Fair Student Tier" },
+              { value: ">60%", label: "Target Monthly Liquidity Index" },
+              { value: ">30%", label: "Eligible SchoolTry Adoption Target" },
+              { value: ">60%", label: "Senior-Year Full-Time Conversion Goal" },
+            ].map((kpi) => (
+              <div
+                key={kpi.label}
+                className="p-4 rounded-2xl bg-bg-secondary border border-border-muted flex flex-col gap-1"
+              >
+                <span className="text-xl sm:text-2xl font-extrabold text-text-primary tracking-tight">
+                  {kpi.value}
+                </span>
+                <span className="text-[11px] text-text-muted leading-snug">{kpi.label}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Section 06: Full-Stack AI Architecture */}
         <section>
           <div className="dark-panel px-6 sm:px-12 py-10 sm:py-12 flex flex-col gap-6">
             <div className="flex flex-col gap-1">
               <span className="text-[11px] font-semibold uppercase tracking-widest text-white/40">
-                05. Full-Stack AI Build
+                06. Full-Stack AI Build
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
                 Vue 3 Frontend + Laravel API + OpenRouter AI Bridge.
