@@ -133,7 +133,7 @@ export default function HomePage() {
       imageBgClass: "bg-[#0F131A]",
       link: "/projects/modda-sormland",
       accentColor: "blue" as const,
-      year: "2024",
+      year: "2025",
     },
   ];
 
