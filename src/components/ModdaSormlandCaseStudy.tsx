@@ -36,7 +36,7 @@ export default function ModdaSormlandCaseStudy() {
       label: "In-Headset Validation",
       value: "14-Person",
       unit: "Usability Test",
-      desc: "Tested the live Meta Quest prototype with 14 participants, uncovering multi-button controller friction that blocked novice VR learners.",
+      desc: "Tested the live Meta Quest prototype with 4 teachers and 10 students, uncovering multi-button controller friction that blocked novice VR learners.",
     },
     {
       label: "Interaction Pivot",
@@ -104,7 +104,7 @@ export default function ModdaSormlandCaseStudy() {
   ];
 
   const teamRoles = [
-    { name: "Godwin Udu", role: "Project Manager, Process Lead, Tech Guide & Client Liaison" },
+    { name: "Godwin Udu", role: "Project Manager, XR UX/UI Designer & Client Liaison" },
     { name: "Deepa Adidamu", role: "Research Guide & Group Lead" },
     { name: "Nargis", role: "Energy / Caretaker & Time Management" },
     { name: "Tomalika", role: "Research & Project Documenter" },
@@ -390,7 +390,7 @@ export default function ModdaSormlandCaseStudy() {
                 Experience-Based STEM Pedagogy
               </h3>
               <p className="text-xs text-text-secondary leading-relaxed">
-                Backed by Modda Sörmland&apos;s XR research synthesis, citing a 75% higher chance of lasting knowledge through experiential learning and 20% improved classroom exam outcomes with VR.
+                Modda Sörmland curates 150+ open, curriculum-linked digital experiences and has trained 150 practitioners across Region Sörmland. The social VR classroom was designed to extend those hands-on STEM sessions into a shared multiplayer space.
               </p>
             </div>
           </div>
@@ -540,7 +540,7 @@ export default function ModdaSormlandCaseStudy() {
                   My Role &amp; Cross-Functional Team
                 </span>
                 <h3 className="text-xl font-bold text-text-primary mt-1">
-                  Project Manager, Spatial Interaction Design &amp; Client Liaison
+                  Project Manager, XR UX/UI Designer &amp; Client Liaison
                 </h3>
               </div>
               <span className="text-xs font-mono text-text-muted">
@@ -549,7 +549,7 @@ export default function ModdaSormlandCaseStudy() {
             </div>
 
             <p className="text-sm text-text-secondary leading-relaxed max-w-4xl">
-              I served as Project Manager and primary client communicator with Modda Sörmland while leading spatial UX/UI design and usability iteration in Unity XR. Working closely with Emelie Fågelstedt&apos;s team, and supported by Industry Lead Gunnlaugur Egilsson and Mentor Henrique Luiz de Freitas Benedito, we translated Modda&apos;s digiphysical mission into a testable Meta Quest multiplayer prototype.
+              I served as Project Manager, XR UX/UI Designer, and primary client communicator with Modda Sörmland, leading spatial UI design and usability iteration in Unity XR. Working closely with Emelie Fågelstedt&apos;s team, and supported by Industry Lead Gunnlaugur Egilsson and Mentor Henrique Luiz de Freitas Benedito, we translated Modda&apos;s digiphysical mission into a testable Meta Quest multiplayer prototype.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
@@ -577,7 +577,7 @@ export default function ModdaSormlandCaseStudy() {
                 Cutting Controller Friction: The Switch to Single-Button Point-and-Click.
               </h2>
               <p className="text-sm sm:text-base text-white/65 leading-relaxed mt-1">
-                In VR for education and training, every extra button binding is a barrier between the learner and the lesson. Putting our working multiplayer prototype on 14 testers revealed that conventional VR controls broke down immediately for novice users.
+                In VR for education and training, every extra button binding is a barrier between the learner and the lesson. Putting our working multiplayer prototype on 14 testers (4 teachers and 10 students) revealed that conventional VR controls broke down immediately for novice users.
               </p>
             </div>
 
@@ -610,7 +610,7 @@ export default function ModdaSormlandCaseStudy() {
                   Cognitive Load on Hardware, Not Learning
                 </h3>
                 <p className="text-xs text-white/65 leading-relaxed">
-                  During in-headset testing with 14 participants, novice users repeatedly paused to ask which button to press, accidentally dropped objects, or got stuck before entering the classroom. Controller mechanics stole attention from peer collaboration.
+                  During in-headset testing with 4 teachers and 10 students, novice users repeatedly paused to ask which button to press, accidentally dropped objects, or got stuck before entering the classroom. Controller mechanics stole attention from peer collaboration.
                 </p>
               </div>
 
@@ -626,7 +626,7 @@ export default function ModdaSormlandCaseStudy() {
                   Single-Button Point-and-Click + Diegetic Labels
                 </h3>
                 <p className="text-xs text-white/80 leading-relaxed">
-                  We consolidated navigation, teleportation, portal entry, room joining, and floating UI controls into a unified <strong className="text-white">single-button point-and-click raycast</strong> paradigm. For direct 3D tools like the whiteboard marker, we anchored live <strong className="text-white">UI Press / Grab</strong> tooltips directly onto the virtual controller so affordances stay visible in-context.
+                  We consolidated navigation, teleportation, portal entry, room joining, and floating UI controls into a unified <strong className="text-white">single-button point-and-click raycast</strong> paradigm, with live <strong className="text-white">UI Press / Grab</strong> tooltips anchored to the virtual controller for whiteboard drawing. After the switch, teachers and students moved through rooms and used classroom tools without stopping for controller walkthroughs, keeping focus on the STEM session rather than the hardware.
                 </p>
               </div>
             </div>
