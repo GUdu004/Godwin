@@ -117,6 +117,24 @@ export default function HomePage() {
       accentColor: "orange" as const,
       year: "2026",
     },
+    {
+      id: "modda-sormland",
+      title: "Modda Sörmland VR",
+      subtitle: "Social VR Classroom & Single-Button Spatial UX (Unity / Meta Quest)",
+      description:
+        "A multiplayer virtual reality classroom connecting students and teachers across nine municipalities in Region Sörmland, redesigned around single-button point-and-click after a 14-person usability test.",
+      tags: ["Social VR", "Spatial UX", "Unity XR & Meta Quest", "14-Person Usability Test"],
+      metrics: [
+        { label: "Regional Scope", value: "9 Municipalities" },
+        { label: "Usability Test", value: "14 Participants" },
+        { label: "Interaction Model", value: "1-Button Point & Click" },
+      ],
+      imageSrc: "/images/projects/modda-sormland/cover_hero.png",
+      imageBgClass: "bg-[#0F131A]",
+      link: "/projects/modda-sormland",
+      accentColor: "blue" as const,
+      year: "2024",
+    },
   ];
 
   const capabilities = [
@@ -254,7 +272,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            {/* Grid layout showcasing 5 featured projects */}
+            {/* Grid layout showcasing 6 featured projects */}
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-10 items-start">
               {/* Row 1: Card 1 (Proptii) + Card 2 (MyEduFusion) */}
               <div className="lg:col-span-3">
@@ -270,9 +288,12 @@ export default function HomePage() {
               <div className="lg:col-span-3">
                 <ProjectCard {...projects[3]} />
               </div>
-              {/* Row 3: Card 5 (JobTry AI full-width closing showcase) */}
-              <div className="lg:col-span-5">
+              {/* Row 3: Card 5 (JobTry AI) + Card 6 (Modda Sörmland VR) */}
+              <div className="lg:col-span-3">
                 <ProjectCard {...projects[4]} />
+              </div>
+              <div className="lg:col-span-2">
+                <ProjectCard {...projects[5]} />
               </div>
             </div>
           </div>

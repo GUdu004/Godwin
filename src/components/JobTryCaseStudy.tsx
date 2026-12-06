@@ -631,14 +631,14 @@ export default function JobTryCaseStudy() {
               Next Case Study
             </span>
             <span className="text-xl font-bold text-text-primary">
-              Proptii: B2B PropTech SaaS &amp; Notification Architecture
+              Modda Sörmland VR: Social VR Classroom &amp; Spatial UX
             </span>
           </div>
           <Link
-            href="/projects/proptii"
+            href="/projects/modda-sormland"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-bg-tertiary border border-border-muted text-text-primary hover:bg-text-primary hover:text-bg-secondary transition-all text-xs font-semibold w-fit"
           >
-            <span>Explore Proptii</span>
+            <span>Explore Modda Sörmland VR</span>
             <ArrowUpRight className="w-4 h-4" />
           </Link>
         </section>
