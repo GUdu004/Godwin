@@ -14,7 +14,7 @@ export default function ProptiiCaseStudy() {
   const [activeImage, setActiveImage] = useState<{ src: string; alt: string } | null>(null);
 
   const metrics = [
-    { label: "Referencing Time", value: "85%", unit: "Reduction", desc: "Streamlined multi-step verification from 5 days to 18 minutes." },
+    { label: "Referencing Time", value: "85%", unit: "Reduction", desc: "Streamlined multi-step verification from 3 days to 18 minutes." },
     { label: "Search Conversion", value: "+34%", unit: "Boost", desc: "Un-gated PLG search model drove higher viewing bookings." },
     { label: "Active Landlords", value: "150+", unit: "Onboarded", desc: "Adopted across UK residential property managers." }
   ];
